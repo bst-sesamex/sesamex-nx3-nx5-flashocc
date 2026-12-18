@@ -1,0 +1,22 @@
+# BSTNNX 8.3.1 compile config for model/c1200/flashocc_m0_img_enc-c1200/
+# Run from conversion/:  bstnnx_run --config configs/c1200/flashocc_m0_img_enc-c1200/occupancy.yaml
+model_path: ./assets/flashocc_m0_img_enc/flashocc_m0_img_enc.onnx
+model_name: flashocc_m0_img_enc
+result_dir: ./work/model/FLASHOCC_C1200/output/m0_img_enc
+device_engine: C1200
+license_free: true
+logging_level: INFO
+Quant:
+  inputs:
+  - name: input.1
+    data_reader_method: random_data_reader
+    non_image_input: true
+  size_limit: 5
+  accuracy_level: 2
+  quantization_method: weight_perchannel
+Backend:
+  net_batch_size: 1
+  partition:
+    partition_method: partition_greedy
+  emulation:
+    profiling_mode: 2
