@@ -1,6 +1,6 @@
 # FlashOcc · `flashocc_r50_bev_occ-a1000`
 
-3D occupancy prediction · NX-3 (A1000) · BSTNNX `8.3.1-de1720ad` · model `flashocc_r50` · part 2 of 2 (`bev_occ`)
+3D occupancy prediction · NX-3000-D008-M · BSTNNX `8.3.1-de1720ad` · model `flashocc_r50` · part 2 of 2 (`bev_occ`)
 
 Parts in execution order: [`flashocc_r50_img_enc-a1000`](../../../benchmarks/a1000/flashocc_r50_img_enc-a1000/occupancy.md) → **`flashocc_r50_bev_occ-a1000`**
 
@@ -8,7 +8,7 @@ Parts in execution order: [`flashocc_r50_img_enc-a1000`](../../../benchmarks/a10
 
 | Item | Value |
 |---|---|
-| Board | Kalos · NX-3 (A1000) |
+| Board | NX-3000-D008-M |
 | System | BST OS `2.1.0_20261117-001338_371859`, kernel `5.10.59+2.0.0-rt52` |
 | Runtime | libbsnnrt `0.13.0`, bstnpu `0.1.5`, firmware `master-v8.0.0`, auto engine |
 | Tool | `tools/bench/bsnn_bench` (native C++17 build) |

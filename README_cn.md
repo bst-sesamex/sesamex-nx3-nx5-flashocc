@@ -2,9 +2,9 @@
 
 # FlashOcc
 
-适用平台为 NX-3（Kalos 开发板，A1000 芯片）和 NX-5（Aura 开发板，C1200 芯片）。
+适用平台为 **NX-3000-D008-M** 和 **NX-5000-D016-M**。
 
-FlashOcc 3D 语义占用预测（M0 / R50），在 NPU 上按图像编码器与 BEV 占用头两段部署。模型由 BSTNNX 8.3.1 为黑芝麻 NX-3（A1000）与 NX-5（C1200）编译；本仓库提供编译后的模型包、Python 与 C++ 示例、转换配置和测试报告。
+FlashOcc 3D 语义占用预测（M0 / R50），在 NPU 上按图像编码器与 BEV 占用头两段部署。模型由 BSTNNX 8.3.1 为这两个平台编译。本仓库提供编译后的模型包、Python 与 C++ 示例、转换配置和测试报告。
 
 ## 概述
 
@@ -26,7 +26,7 @@ FlashOcc 3D 语义占用预测（M0 / R50），在 NPU 上按图像编码器与 
 
 ## 支持的模型
 
-| 模型 | 任务 | 输入 | 段数 | NX-3（A1000）单次分段合计折算 FPS | NX-5（C1200）单次分段合计折算 FPS |
+| 模型 | 任务 | 输入 | 段数 | NX-3000-D008-M (FPS) | NX-5000-D016-M (FPS) |
 |-|-|-|-:|-:|-:|
 | `flashocc_m0` | 3D 占用预测 | 1x3x256x704 | 2 | 19.27 ([1](benchmarks/a1000/flashocc_m0_img_enc-a1000/occupancy.md) + [2](benchmarks/a1000/flashocc_m0_bev_occ-a1000/occupancy.md)) | 32.72 ([1](benchmarks/c1200/flashocc_m0_img_enc-c1200/occupancy.md) + [2](benchmarks/c1200/flashocc_m0_bev_occ-c1200/occupancy.md)) |
 | `flashocc_r50` | 3D 占用预测 | 1x3x256x704 | 2 | 11.26 ([1](benchmarks/a1000/flashocc_r50_img_enc-a1000/occupancy.md) + [2](benchmarks/a1000/flashocc_r50_bev_occ-a1000/occupancy.md)) | 22.14 ([1](benchmarks/c1200/flashocc_r50_img_enc-c1200/occupancy.md) + [2](benchmarks/c1200/flashocc_r50_bev_occ-c1200/occupancy.md)) |
@@ -37,12 +37,12 @@ FlashOcc 3D 语义占用预测（M0 / R50），在 NPU 上按图像编码器与 
 
 ## 模型包
 
-| 芯片 | 模型 | 包目录（按执行顺序） | 大小 | 编译配置 | 测试报告 |
+| 平台 | 模型 | 包目录（按执行顺序） | 大小 | 编译配置 | 测试报告 |
 |-|-|-|-:|-|-|
-| A1000 | `flashocc_m0` | `flashocc_m0_img_enc-a1000` → `flashocc_m0_bev_occ-a1000` | 38.6 MiB | [1](conversion/configs/a1000/flashocc_m0_img_enc-a1000/occupancy.yaml) [2](conversion/configs/a1000/flashocc_m0_bev_occ-a1000/occupancy.yaml) | [1](benchmarks/a1000/flashocc_m0_img_enc-a1000/occupancy.md) [2](benchmarks/a1000/flashocc_m0_bev_occ-a1000/occupancy.md) |
-| C1200 | `flashocc_m0` | `flashocc_m0_img_enc-c1200` → `flashocc_m0_bev_occ-c1200` | 38.6 MiB | [1](conversion/configs/c1200/flashocc_m0_img_enc-c1200/occupancy.yaml) [2](conversion/configs/c1200/flashocc_m0_bev_occ-c1200/occupancy.yaml) | [1](benchmarks/c1200/flashocc_m0_img_enc-c1200/occupancy.md) [2](benchmarks/c1200/flashocc_m0_bev_occ-c1200/occupancy.md) |
-| A1000 | `flashocc_r50` | `flashocc_r50_img_enc-a1000` → `flashocc_r50_bev_occ-a1000` | 43.2 MiB | [1](conversion/configs/a1000/flashocc_r50_img_enc-a1000/occupancy.yaml) [2](conversion/configs/a1000/flashocc_r50_bev_occ-a1000/occupancy.yaml) | [1](benchmarks/a1000/flashocc_r50_img_enc-a1000/occupancy.md) [2](benchmarks/a1000/flashocc_r50_bev_occ-a1000/occupancy.md) |
-| C1200 | `flashocc_r50` | `flashocc_r50_img_enc-c1200` → `flashocc_r50_bev_occ-c1200` | 43.2 MiB | [1](conversion/configs/c1200/flashocc_r50_img_enc-c1200/occupancy.yaml) [2](conversion/configs/c1200/flashocc_r50_bev_occ-c1200/occupancy.yaml) | [1](benchmarks/c1200/flashocc_r50_img_enc-c1200/occupancy.md) [2](benchmarks/c1200/flashocc_r50_bev_occ-c1200/occupancy.md) |
+| NX-3000-D008-M | `flashocc_m0` | `flashocc_m0_img_enc-a1000` → `flashocc_m0_bev_occ-a1000` | 38.6 MiB | [1](conversion/configs/a1000/flashocc_m0_img_enc-a1000/occupancy.yaml) [2](conversion/configs/a1000/flashocc_m0_bev_occ-a1000/occupancy.yaml) | [1](benchmarks/a1000/flashocc_m0_img_enc-a1000/occupancy.md) [2](benchmarks/a1000/flashocc_m0_bev_occ-a1000/occupancy.md) |
+| NX-5000-D016-M | `flashocc_m0` | `flashocc_m0_img_enc-c1200` → `flashocc_m0_bev_occ-c1200` | 38.6 MiB | [1](conversion/configs/c1200/flashocc_m0_img_enc-c1200/occupancy.yaml) [2](conversion/configs/c1200/flashocc_m0_bev_occ-c1200/occupancy.yaml) | [1](benchmarks/c1200/flashocc_m0_img_enc-c1200/occupancy.md) [2](benchmarks/c1200/flashocc_m0_bev_occ-c1200/occupancy.md) |
+| NX-3000-D008-M | `flashocc_r50` | `flashocc_r50_img_enc-a1000` → `flashocc_r50_bev_occ-a1000` | 43.2 MiB | [1](conversion/configs/a1000/flashocc_r50_img_enc-a1000/occupancy.yaml) [2](conversion/configs/a1000/flashocc_r50_bev_occ-a1000/occupancy.yaml) | [1](benchmarks/a1000/flashocc_r50_img_enc-a1000/occupancy.md) [2](benchmarks/a1000/flashocc_r50_bev_occ-a1000/occupancy.md) |
+| NX-5000-D016-M | `flashocc_r50` | `flashocc_r50_img_enc-c1200` → `flashocc_r50_bev_occ-c1200` | 43.2 MiB | [1](conversion/configs/c1200/flashocc_r50_img_enc-c1200/occupancy.yaml) [2](conversion/configs/c1200/flashocc_r50_bev_occ-c1200/occupancy.yaml) | [1](benchmarks/c1200/flashocc_r50_img_enc-c1200/occupancy.md) [2](benchmarks/c1200/flashocc_r50_bev_occ-c1200/occupancy.md) |
 
 模型包在本仓库 `model/<芯片>/<包目录>/` 下，克隆后可直接在板端使用。执行 `sh tools/verify.sh --chip <芯片> <模型>` 按 `manifest.yaml` 校验每个文件的 SHA256。
 
@@ -74,7 +74,7 @@ sh tools/install_pybsnn.sh "$PYBSNN_WHEEL"
 ```
 
 ```bash
-# 板端，在仓库根目录执行（在 A1000 平台上使用 --chip a1000）
+# 板端，在仓库根目录执行（在 NX-3000-D008-M 平台上使用 --chip a1000）
 python3 tools/zoo.py list
 sh tools/verify.sh --chip c1200 flashocc_m0
 sh tools/run.sh flashocc_m0 --chip c1200

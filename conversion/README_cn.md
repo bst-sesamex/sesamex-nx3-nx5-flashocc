@@ -30,16 +30,16 @@ bstnnx_run --config configs/a1000/flashocc_m0_bev_occ-a1000/occupancy.yaml
 
 ## 编译配置
 
-| 芯片 | 包目录 | 配置 | 浮点模型（`model_path`） | 随附 | 校准输入 |
+| 平台 | 包目录 | 配置 | 浮点模型（`model_path`） | 随附 | 校准输入 |
 |-|-|-|-|-|-|
-| A1000 | `flashocc_m0_img_enc-a1000` | [configs/a1000/flashocc_m0_img_enc-a1000/occupancy.yaml](configs/a1000/flashocc_m0_img_enc-a1000/occupancy.yaml) | `./assets/flashocc_m0_img_enc/flashocc_m0_img_enc.onnx` | 是 | 随机 |
-| A1000 | `flashocc_m0_bev_occ-a1000` | [configs/a1000/flashocc_m0_bev_occ-a1000/occupancy.yaml](configs/a1000/flashocc_m0_bev_occ-a1000/occupancy.yaml) | `./assets/flashocc_m0_bev_occ/flashocc_m0_bev_occ.onnx` | 是 | 随机 |
-| C1200 | `flashocc_m0_img_enc-c1200` | [configs/c1200/flashocc_m0_img_enc-c1200/occupancy.yaml](configs/c1200/flashocc_m0_img_enc-c1200/occupancy.yaml) | `./assets/flashocc_m0_img_enc/flashocc_m0_img_enc.onnx` | 是 | 随机 |
-| C1200 | `flashocc_m0_bev_occ-c1200` | [configs/c1200/flashocc_m0_bev_occ-c1200/occupancy.yaml](configs/c1200/flashocc_m0_bev_occ-c1200/occupancy.yaml) | `./assets/flashocc_m0_bev_occ/flashocc_m0_bev_occ.onnx` | 是 | 随机 |
-| A1000 | `flashocc_r50_img_enc-a1000` | [configs/a1000/flashocc_r50_img_enc-a1000/occupancy.yaml](configs/a1000/flashocc_r50_img_enc-a1000/occupancy.yaml) | `./assets/flashocc_r50_img_enc/flashocc_r50_img_enc.onnx` | 是 | 随机 |
-| A1000 | `flashocc_r50_bev_occ-a1000` | [configs/a1000/flashocc_r50_bev_occ-a1000/occupancy.yaml](configs/a1000/flashocc_r50_bev_occ-a1000/occupancy.yaml) | `./assets/flashocc_r50_bev_occ/flashocc_r50_bev_occ.onnx` | 是 | 随机 |
-| C1200 | `flashocc_r50_img_enc-c1200` | [configs/c1200/flashocc_r50_img_enc-c1200/occupancy.yaml](configs/c1200/flashocc_r50_img_enc-c1200/occupancy.yaml) | `./assets/flashocc_r50_img_enc/flashocc_r50_img_enc.onnx` | 是 | 随机 |
-| C1200 | `flashocc_r50_bev_occ-c1200` | [configs/c1200/flashocc_r50_bev_occ-c1200/occupancy.yaml](configs/c1200/flashocc_r50_bev_occ-c1200/occupancy.yaml) | `./assets/flashocc_r50_bev_occ/flashocc_r50_bev_occ.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `flashocc_m0_img_enc-a1000` | [configs/a1000/flashocc_m0_img_enc-a1000/occupancy.yaml](configs/a1000/flashocc_m0_img_enc-a1000/occupancy.yaml) | `./assets/flashocc_m0_img_enc/flashocc_m0_img_enc.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `flashocc_m0_bev_occ-a1000` | [configs/a1000/flashocc_m0_bev_occ-a1000/occupancy.yaml](configs/a1000/flashocc_m0_bev_occ-a1000/occupancy.yaml) | `./assets/flashocc_m0_bev_occ/flashocc_m0_bev_occ.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `flashocc_m0_img_enc-c1200` | [configs/c1200/flashocc_m0_img_enc-c1200/occupancy.yaml](configs/c1200/flashocc_m0_img_enc-c1200/occupancy.yaml) | `./assets/flashocc_m0_img_enc/flashocc_m0_img_enc.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `flashocc_m0_bev_occ-c1200` | [configs/c1200/flashocc_m0_bev_occ-c1200/occupancy.yaml](configs/c1200/flashocc_m0_bev_occ-c1200/occupancy.yaml) | `./assets/flashocc_m0_bev_occ/flashocc_m0_bev_occ.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `flashocc_r50_img_enc-a1000` | [configs/a1000/flashocc_r50_img_enc-a1000/occupancy.yaml](configs/a1000/flashocc_r50_img_enc-a1000/occupancy.yaml) | `./assets/flashocc_r50_img_enc/flashocc_r50_img_enc.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `flashocc_r50_bev_occ-a1000` | [configs/a1000/flashocc_r50_bev_occ-a1000/occupancy.yaml](configs/a1000/flashocc_r50_bev_occ-a1000/occupancy.yaml) | `./assets/flashocc_r50_bev_occ/flashocc_r50_bev_occ.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `flashocc_r50_img_enc-c1200` | [configs/c1200/flashocc_r50_img_enc-c1200/occupancy.yaml](configs/c1200/flashocc_r50_img_enc-c1200/occupancy.yaml) | `./assets/flashocc_r50_img_enc/flashocc_r50_img_enc.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `flashocc_r50_bev_occ-c1200` | [configs/c1200/flashocc_r50_bev_occ-c1200/occupancy.yaml](configs/c1200/flashocc_r50_bev_occ-c1200/occupancy.yaml) | `./assets/flashocc_r50_bev_occ/flashocc_r50_bev_occ.onnx` | 是 | 随机 |
 
 ## 输入格式
 
